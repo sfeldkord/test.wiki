@@ -1,1 +1,0 @@
-Some *bold* text with a tag 
